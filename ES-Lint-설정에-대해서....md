@@ -14,3 +14,21 @@
 ✔ What line endings do you use? · unix
 ✔ Do you require semicolons? · Yes
 ```
+
+## ES prettier
+```
+yarn add --dev prettier-eslint
+```
+
+```
+{
+  "singleQuote": true,
+  "semi": true,
+  "useTabs": false,
+  "tabWidth": 2,
+  "trailingComma": "all",
+  "printWidth": 120
+}
+```
+
+
