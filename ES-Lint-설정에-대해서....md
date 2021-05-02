@@ -1,6 +1,6 @@
 ## ES Lint 설정에 대해서...
 ```
-❯ npx eslint --init
+❯ yarn eslint --init
 
 ✔ How would you like to use ESLint? · style
 ✔ What type of modules does your project use? · esm
